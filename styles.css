@@ -1,0 +1,43 @@
+body {
+    background-color: #111;
+    color: #00FF00; /* Класичний зелений текст */
+    font-family: 'Consolas', 'Courier New', monospace; /* Моноширинний шрифт */
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    align-items: flex-start; /* Виведення тексту зверху */
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+#terminal {
+    width: 100%;
+    max-width: 900px; /* Обмеження ширини для кращого вигляду */
+    line-height: 1.4;
+    white-space: pre-wrap; /* Зберігає переноси рядків */
+}
+
+#output {
+    min-height: 20px; /* Щоб термінал не стрибав */
+}
+
+/* Анімований курсор */
+#cursor {
+    display: inline-block;
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    from, to { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* Стиль для ASCII-анімації */
+.ascii-frame {
+    white-space: pre;
+    font-size: 10px; 
+    /* color: #00FFC0; <-- ВИДАЛИТИ АБО ЗАКОМЕНТУВАТИ */
+    color: inherit; /* Успадковує колір body, який ми також змінюємо */
+    display: none; 
+}
